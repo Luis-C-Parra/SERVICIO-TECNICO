@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiénes Somos | Servicio Técnico Ibáñez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.jpg" alt="Logo Servicio Técnico Ibáñez" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <span class="brand-title">SERVICIO TÉCNICO IBÁÑEZ</span>
+          <span class="brand-sub">Reparaciones del Hogar</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="trabajos.html">Trabajos</a>
+        <a href="nosotros.html">Quiénes Somos</a>
+        <a href="resenas.html">Reseñas</a>
+        <a href="ubicacion.html">Ubicación</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="badge">Compromiso y experiencia</span>
+      <h1>Quiénes Somos y Nuestros Valores</h1>
+      <p>Atención directa, soluciones honestas y respaldo técnico en cada trabajo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-tag">Nuestro Equipo</span>
+        <h2>Técnicos de confianza, soluciones en una sola visita</h2>
+        <p>
+          En <strong>Servicio Técnico Ibáñez</strong> somos un equipo liderado por <strong>Matías y Javi</strong> con taller en el corazón de Balvanera (<strong>Rincón 584</strong>). Sabemos lo incómodo que es cuando se rompe un electrodoméstico esencial o surge un desperfecto en casa.
+        </p>
+        <p>
+          Por eso ofrecemos un servicio integral: desde reparar tu heladera, lavarropas o aire acondicionado, hasta resolver instalaciones sanitarias, electricidad o pintura sin que tengas que llamar a cinco gremios distintos.
+        </p>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">🤝</div>
+          <h3>Honestidad y Claridad</h3>
+          <p>Diagnóstico sincero antes de tocar nada. Presupuesto claro y sin sorpresas.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">⚡</div>
+          <h3>Respuesta Rápida</h3>
+          <p>Coordinación directa por WhatsApp con los técnicos, sin intermediarios ni demoras.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🛡️</div>
+          <h3>Trabajos Garantizados</h3>
+          <p>Usamos repuestos de calidad y respaldamos cada reparación e instalación.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon">🏠</div>
+          <h3>Solución Integral</h3>
+          <p>Electrodomésticos, refrigeración, electricidad, sanitarios y pintura en un mismo lugar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bloque de Contacto Directo por WhatsApp -->
+  <section class="wa-banner-section">
+    <div class="container wa-banner-box">
+      <div class="wa-banner-text">
+        <h2>Hablá directamente con los dueños</h2>
+        <p>Sin call centers ni vueltas: coordinás tu visita mano a mano con Matías o Javi.</p>
+      </div>
+      <div class="wa-banner-actions">
+        <a href="https://wa.me/5491170026037?text=Hola%20Mat%C3%ADas%2C%20te%20contacto%20desde%20la%20web%20de%20Servicio%20T%C3%A9cnico%20Ib%C3%A1%C3%B1ez."
+           target="_blank" rel="noopener" class="btn-wa btn-wa-primary">
+          <svg viewBox="0 0 24 24" class="wa-icon"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+          <div>
+            <span class="wa-label">WhatsApp Matías</span>
+            <span class="wa-number">+54 9 11 7002-6037</span>
+          </div>
+        </a>
+        <a href="https://wa.me/5491132350830?text=Hola%20Javi%2C%20te%20contacto%20desde%20la%20web%20de%20Servicio%20T%C3%A9cnico%20Ib%C3%A1%C3%B1ez."
+           target="_blank" rel="noopener" class="btn-wa btn-wa-secondary">
+          <svg viewBox="0 0 24 24" class="wa-icon"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z"/></svg>
+          <div>
+            <span class="wa-label">WhatsApp Javi</span>
+            <span class="wa-number">+54 9 11 3235-0830</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>SERVICIO TÉCNICO IBÁÑEZ</strong>
+        <p>Rincón 584 (entre México y Venezuela) • Reparaciones del Hogar</p>
+      </div>
+      <div class="footer-right">
+        <p class="copyright">© 2026 Servicio Técnico Ibáñez. Todos los derechos reservados.</p>
+        <p class="dev-signature">Desarrollo web: Lic. Luis C. Parra</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar">
+    <a href="https://wa.me/5491170026037?text=Hola%20Mat%C3%ADas%2C%20te%20escribo%20desde%20la%20web%20de%20Servicio%20T%C3%A9cnico%20Ib%C3%A1%C3%B1ez."
+       target="_blank" rel="noopener" class="sticky-wa sticky-matias">
+      💬 WhatsApp Matías
+    </a>
+    <a href="https://wa.me/5491132350830?text=Hola%20Javi%2C%20te%20escribo%20desde%20la%20web%20de%20Servicio%20T%C3%A9cnico%20Ib%C3%A1%C3%B1ez."
+       target="_blank" rel="noopener" class="sticky-wa sticky-javi">
+      💬 WhatsApp Javi
+    </a>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
